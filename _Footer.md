@@ -1,3 +1,4 @@
-_Adam Valtr,_
-_FIS VŠE v Praze,_
-_2021 Bakalářská práce_
+_Adam Valtr_
+_, FIS VŠE v Praze_
+_, Bakalářská práce_
+_, 2021_
