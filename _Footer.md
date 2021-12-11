@@ -1,3 +1,3 @@
-_Adam Valtr_
-_FIS VŠE v Praze_
+_Adam Valtr,_
+_FIS VŠE v Praze,_
 _2021 Bakalářská práce_
