@@ -1,6 +1,3 @@
-
-# Grafana
-
 Popis ukázkového dashboardu a upozornění v Grafana a jejich Flux dotazy do databáze.
 
 ## Použití
