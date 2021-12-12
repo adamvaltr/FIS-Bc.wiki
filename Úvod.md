@@ -8,6 +8,8 @@ Vypracované programové vybavení také zahrnuje šablonu dashboardu Grafana, j
 
 Celý soubor programového vybavení tedy funguje jako celek a jeho jednotlivé části se navzájem doplňují.
 
+Při popisu cesty k jednotlivým částem softwarového vybavení se za kořenový adresář `/` považuje `FIS-Bc` - pokud není uvedeno jinak, cesty jsou uváděny relativně k němu.
+
 ## Členění dokumentace
 
 Dokumentace je rozdělena do tří hlavních kapitol zastřešujících funkční celky v pořadí ve kterém autor doporučuje programové vybavení použít:
