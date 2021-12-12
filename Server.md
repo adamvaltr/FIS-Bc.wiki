@@ -89,7 +89,7 @@ Průběh skriptem řídí funkce `execute()`. Ta volá tyto ostatní funkce v po
 
 ## Skript `configure.sh`
 
-Tímto skriptem je výrazně zautomatizován proces nastavení InfluxDB a Grafana. Vytvoří databázi a připraví ji pro čtení a zápis na základě autorizace `API Tokeny`, změní defaulní hesla a dokáže obstarat `TLS` certifikát podepsaný Let's Encrypt, který umožní komunikaci s databází přes `HTTPS`.
+Tímto skriptem je výrazně zautomatizován proces nastavení InfluxDB a Grafana. Vytvoří databázi a připraví ji pro čtení a zápis na základě autorizace `API Tokeny`, změní defaultní hesla a dokáže obstarat `TLS` certifikát podepsaný Let's Encrypt, který umožní komunikaci s databází přes `HTTPS`.
 
 Mnoho kroků tohoto skriptu vyžaduje vstup od uživatele. Aby nebylo nutné dotazované hodnoty zadávat ručně, je možné je předvyplnit do proměnných ve zdrojovém kódu. Předvyplnitelné proměnné jsou:
 
