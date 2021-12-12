@@ -159,7 +159,7 @@ Grafana získaná data o výkonu jednotlivých generátorů sečte sloučením �
 Panel koláčový graf, který zobrazuje průměrný výkon soustrojí jako podíl na celku v `kWh`.
 
 #### Flux dotaz
-Získá průměr všechn dat o výkonu od pevného datumu a vypočítá jejich průměr.
+Získá průměr všech dat o výkonu od pevného datumu a vypočítá jejich průměr.
 
 ```Flux
 from(bucket:"mve")
