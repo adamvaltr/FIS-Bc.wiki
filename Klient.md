@@ -43,7 +43,7 @@ Použité balíčky:
 
 ### Práce s daty
 
-Data, která se odesílají do databáze jsou popsána slovníkem `data_structure`. Tyto data představují ilustrativní senzory, kterými bývají běžně osazeny malé vodní elektrárny. Jsou to měřídla výkonu generátorů, hladinové sondy a teplotní čidla. Slovník obsahuje celkem deset sond - dvě měřidla výkonu, čtyři hladinové sondy a čtyři teplotní čidla. Myšlená MVE, kterou se data snaží ilustrovat, je osazena dvěma turbínovými soustrojímy. Na každé soustrojí tak připadají jedno měřidlo výkonu, dvě hladinové sondy a dvě teplotní čídla.
+Data, která se odesílají do databáze jsou popsána slovníkem `data_structure`. Tato data představují ilustrativní senzory, kterými bývají běžně osazeny malé vodní elektrárny. Jsou to měřídla výkonu generátorů, hladinové sondy a teplotní čidla. Slovník obsahuje celkem deset sond - dvě měřidla výkonu, čtyři hladinové sondy a čtyři teplotní čidla. Myšlená MVE, kterou se data snaží ilustrovat, je osazena dvěma turbínovými soustrojími. Na každé soustrojí tak připadá jedno měřidlo výkonu, dvě hladinové sondy a dvě teplotní čidla.
 
 Každy senzor je ve slovníku reprezentován klíčem. Hodnotou každého klíče je pak vnořený slovník, který obsahuje dva tagy a měřenou hodnotu typu `integer`. Tagy určují k jakému soustrojí daný senzor patří a o jaký typ senzoru se jedná.
 
