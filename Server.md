@@ -77,7 +77,7 @@ Průběh skriptem řídí funkce `execute()`. Ta volá tyto ostatní funkce v po
 | Název funkce           | Popis                                                                                               |
 |------------------------|:----------------------------------------------------------------------------------------------------|
 | `os_check()`           | zkontroluje zda `/etc/os-release` obsahuje frázy `debian`                                           |
-| `package_update()`     | `apt` aktualizuje seznam dostupných balíčků a nainstaluje aktualizace - pokud je k dispozici           |
+| `package_update()`     | `apt` aktualizuje seznam dostupných balíčků a nainstaluje aktualizace - pokud jsou k dispozici           |
 | `install_depend()`     | pokud nutno, nainstaluje nástroje nutné k úspěšné exekuci skriptu (`wget gpg apt-transport-https software-properties-common`) |
 | `add_influx_repo()`    | přidá repozitář InfluxDB a jeho veřejný klíč do zdrojů `apt`                                        |
 | `add_grafana_repo()`   | přidá repozitář Grafana a jeho veřejný klíč do zdrojů `apt`                                         |
