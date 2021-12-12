@@ -556,7 +556,7 @@ from(bucket:"mve")
 
 ### Průměrná hladina nad MVE
 
-Panel stat zobrazuje průměrnou výšku hladiny nad oběma soustrojímy v `cm`. Pokud je průměrná hladina méně než `0` centimetrů, pak je panel červený, jinak je zelený.
+Panel stat zobrazuje průměrnou výšku hladiny nad oběma soustrojími v `cm`. Pokud je průměrná hladina méně než `0` centimetrů, pak je panel červený, jinak je zelený.
 
 #### Flux dotaz pro Průměrná hladina nad MVE
 
@@ -579,7 +579,7 @@ Grafana nejdříve sloučí řádky tabulky se stejnou časovou značkou a zprů
 
 ### Průměrná hladina pod MVE
 
-Panel stat zobrazuje průměrnou výšku hladiny pod oběma soustrojímy v `cm`. Pokud je průměrná hladina méně než `0` centimetrů, pak je panel zelený, jinak je červený. Tedy opak logiky panelu Průměrná hladina nad MVE, neboť pod soustrojímy se preferuje záporná hladina.
+Panel stat zobrazuje průměrnou výšku hladiny pod oběma soustrojími v `cm`. Pokud je průměrná hladina méně než `0` centimetrů, pak je panel zelený, jinak je červený. Tedy opak logiky panelu Průměrná hladina nad MVE, neboť pod soustrojími se preferuje záporná hladina.
 
 #### Flux dotaz pro Průměrná hladina pod MVE
 
@@ -602,7 +602,7 @@ Grafana nejdříve sloučí řádky tabulky se stejnou časovou značkou a zprů
 
 ### Teplota ložisek
 
-Panel časová řada, který zobrazuje teplotu ložisek generátorů a turbím v liniovém grafu. Na ose `X` je čas a na ose `Y` teplota ve stupňích Celsia. V grafu jsou tedy vykresleny čtyři linie, z nichž každá reprezentuje data z jedné teplotní sondy.
+Panel časová řada, který zobrazuje teplotu ložisek generátorů a turbín v liniovém grafu. Na ose `X` je čas a na ose `Y` teplota ve stupních Celsia. V grafu jsou tedy vykresleny čtyři linie, z nichž každá reprezentuje data z jedné teplotní sondy.
 
 #### Flux dotaz pro Teplota ložisek
 
