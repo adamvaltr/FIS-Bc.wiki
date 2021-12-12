@@ -199,7 +199,7 @@ Grafana pro získaná agregovaná data přidá sloupec se součtem dat z řádku
 
 Panel upozornění zobrazuje seznam aktivních upozorněních s počítadlem, indikujícím, jak dlouho je již upozornění aktivní. Upozornění se řadí dle času aktivace - tedy nejaktuálnější upozornění se zobrazí v seznamu první.
 
-Smyslem upozornění je identifikovat neobvyklé nebo nebezpečné stavy elektrýrny a informovat o nich obsluhu, aby mohla situaci investigovat a případně zakročit.
+Smyslem upozornění je identifikovat neobvyklé nebo nebezpečné stavy elektrárny a informovat o nich obsluhu, aby mohla situaci investigovat a případně zakročit.
 
 #### Upozornění: Výkon
 
@@ -252,7 +252,7 @@ OR      avg()   of  B   IS BELOW    10
 
 #### Upozornění: Hladina
 
-Slouží k upozornění na stav elektrárny, kdy průměrná hladina reportovaná alespoň jednou sondou se vychílý z romezí `-10` až `10` centimetrů.
+Slouží k upozornění na stav elektrárny, kdy průměrná hladina reportovaná alespoň jednou sondou se vychýlí z rozmezí `-10` až `10` centimetrů.
 
 ##### Flux dotazy pro upozornění
 
