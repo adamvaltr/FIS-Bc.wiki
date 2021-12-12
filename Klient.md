@@ -6,7 +6,7 @@ Popis programu napsaného v jazyce `Python`, který slouží ke generování a o
 
 Program je zamýšlen jako generátor dat, běžící v nekonečné smyčce na zařízení s přístupem k internetu, aby mohl vygenerovaná data v patřičném formátu odesílat na `API` databázového serveru.
 
-Program se spouští bez argumentů, např. příkazem `python3 main.py`. Součástí programu je konfigurační soubor `options.json`, který musí být nutně umístěn ve stejném adresáři, jako samotný program. Před samotným spuštěním programu by měl uživatel upravit konfigurační soubor, aby odpovídal jeho specifickým podmínkám.
+Program se spouští bez argumentů, např. příkazem `python3 main.py`. Součástí programu je konfigurační soubor `options.json`, který musí být nutně umístěn ve stejném adresáři jako samotný program. Před samotným spuštěním programu by měl uživatel upravit konfigurační soubor, aby odpovídal jeho specifickým podmínkám.
 
 ### Konfigurační soubor
 
