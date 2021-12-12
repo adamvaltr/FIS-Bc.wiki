@@ -71,7 +71,7 @@ Každy senzor je ve slovníku reprezentován klíčem. Hodnotou každého klíč
 - `hladinaCm`
 - `teplotaCelsia`
 
-Aby docházelo ke změně měřených hodnot a do databáze se dokola nezapisovala stejná data, jsou v každé iteraci volány funkce `change_temperature()`, `change_level()` a `change_power()`. Tyto funkce náhodně změní hodnotu daného měření z předchozí iterace o `integer` z rozmezí `<-1;1>`. Jelikož by takto náhodně upravované data mohly nabývat hodnot, která by v kontextu ilustrace reálné MVE byly nesmyslné, volá se po každé změně funkce `norm_value()`, která zaručuje, že se hodnoty měření nevychýlí z přednastavených rozmezí. Rozmezí pro jednotlivé typy měření jsou uvedeny v následující tabulce.
+Aby docházelo ke změně měřených hodnot a do databáze se dokola nezapisovala stejná data, jsou v každé iteraci volány funkce `change_temperature()`, `change_level()` a `change_power()`. Tyto funkce náhodně změní hodnotu daného měření z předchozí iterace o `integer` z rozmezí `<-1;1>`. Jelikož by takto náhodně upravovaná data mohla nabývat hodnot, která by v kontextu ilustrace reálné MVE byla nesmyslná, volá se po každé změně funkce `norm_value()`, která zaručuje, že se hodnoty měření nevychýlí z přednastavených rozmezí. Rozmezí pro jednotlivé typy měření jsou uvedeny v následující tabulce.
 
 | Název hodnoty  | Rozmezí   |
 |----------------|----------:|
