@@ -16,7 +16,7 @@ Dostupná nastavení:
 
 - `protocol`    :   http nebo https,
 - `domain`      :   doménové jméno směřující na adresu Vaší InfluxDB instance. Lze zadat přímo `IPv4` adresu,
-- `port`        :   `TCP/IP` port na kterém je InfluxDB dostupná. Defaulně `8086`,
+- `port`        :   `TCP/IP` port na kterém je InfluxDB dostupná. Defaultně `8086`,
 - `org`         :   název organizace, který byl zadán při tvorbě databáze,
 - `bucket`      :   název kbelíku, který byl zadán při tvorbě databáze,
 - `precision`   :   přesnost s jakou databáze k příchozím datům přiřadí časovou značku (`us, ns, ms, s`),
