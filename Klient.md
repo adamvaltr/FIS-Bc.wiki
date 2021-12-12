@@ -1,3 +1,5 @@
+- Adresář: `/client`
+
 Popis programu v napsaného v jazyce `Python`, který slouží ke generování a odesílání dat do databázového serveru pomocí `HTTP POST` požadavků.
 
 ## Použití
