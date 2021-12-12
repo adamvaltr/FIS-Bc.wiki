@@ -116,7 +116,7 @@ Průběh skriptem řídí funkce `execute()`. Ta volá tyto ostatní funkce v po
 
 ### Konfigurační soubory InfluxDB `config.toml` a Grafana `grafana.ini`
 
-Upravuje nastavení databázového serveru InfluxDB platformy Grafana aby pro komunikaci používaly namísto `HTTP` zabezpečené `HTTPS` pomocí certifikátu a klíče od Let's Encrypt obstaraného pomocí `certbot`.
+Upravuje nastavení databázového serveru InfluxDB platformy Grafana, aby pro komunikaci používaly namísto `HTTP` zabezpečené `HTTPS` pomocí certifikátu a klíče od Let's Encrypt obstaraného pomocí `certbot`.
 
 Tyto soubory použije funkce `deploy_tls_config()` k nasazení `TLS`.
 
