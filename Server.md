@@ -4,7 +4,7 @@ Tato část dokumentace popisuje CLI nástroj `setup.sh` sestrojený v `Bash`, c
 
 ## Použití
 
-Nástroj služí primárně k automatizaci instalace a konfigurace InfluxDD a Grafana, ale také umožňuje software, který byl v jeho průběhu nainstalován zase odinstalovat včetně nasazené konfigurace.
+Nástroj slouží primárně k automatizaci instalace a konfigurace InfluxDD a Grafana, ale také umožňuje software, který byl v jeho průběhu nainstalován zase odinstalovat včetně nasazené konfigurace.
 
 Spuštění nástroje je možné např. příkazem `bash setup.sh`. Pamatujte, že je při exekuci nutné se nacházet v adresáři `/server` a struktura podadresářů ani názvy souborů nesmí být změněny bez korespondujících změn ve zdrojových kódech - jinak odkazy mezi jednotlivýmí skripty nebudou fungovat.
 
