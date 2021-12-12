@@ -1,4 +1,4 @@
-Tento dokument obsahuje dokumentaci programového vybavení, která je součástí bakalářské práce Adama Valtra na téma Řízení malé vodní elektrárny vypracované v roce 2021 na Fakultě informatiky a statistiky Vysoké školy ekonomické v Praze.
+Tento dokument obsahuje dokumentaci programového vybavení, jež je součástí bakalářské práce Adama Valtra na téma Řízení malé vodní elektrárny vypracované v roce 2021 na Fakultě informatiky a statistiky Vysoké školy ekonomické v Praze.
 
 Vypracované programové vybavení zahrnuje CLI nástroj napsaný v `Bash Shell`, který na systému s Linux Debian nebo distribuci z něj odvozenou dokáže nainstalovat, nakonfigurovat nebo odinstalovat databázový server InfluxDB a webovou analytickou a vizualizační platformu Grafana tak, aby klientské zařízení (v tomto případě MVE) mohlo odesílat svá senzorová data na server přes zabezpečené `HTTPS`, a tato data byla dostupná pro následnou analýzu a vizualizaci v Grafana.
 
